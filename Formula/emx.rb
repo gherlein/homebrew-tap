@@ -5,20 +5,20 @@
 class Emx < Formula
   desc "Fast terminal editor with Emacs keybindings, built for working alongside coding agents"
   homepage "https://github.com/emergingrobotics/emx"
-  version "0.0.7"
+  version "0.0.8"
   license "MIT OR Apache-2.0"
   depends_on :linux
 
   if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-    url "https://github.com/emergingrobotics/emx/releases/download/v0.0.7/emx_0.0.7_linux_amd64.tar.gz"
-    sha256 "88af4ee5c46b95b1a0fd870222402eade15e9e3084b10a4ded0c64a82d613ed8"
+    url "https://github.com/emergingrobotics/emx/releases/download/v0.0.8/emx_0.0.8_linux_amd64.tar.gz"
+    sha256 "0a9659ba9c697c76c9cc4ee929d50795a04ac077e42334bb9bbda36acc246598"
     define_method(:install) do
       bin.install "emx"
     end
   end
   if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/emergingrobotics/emx/releases/download/v0.0.7/emx_0.0.7_linux_arm64.tar.gz"
-    sha256 "42bc6c289a828381431c8e2f6fde822d3e64e32e231cf1fd4b91f849b004b861"
+    url "https://github.com/emergingrobotics/emx/releases/download/v0.0.8/emx_0.0.8_linux_arm64.tar.gz"
+    sha256 "0595a49336db5b94997f9adc28b7a6a9604416499bc5954e31ea539eab804aad"
     define_method(:install) do
       bin.install "emx"
     end
