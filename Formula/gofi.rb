@@ -5,21 +5,21 @@
 class Gofi < Formula
   desc "Programmatic control of Ubiquiti UniFi UDM Pro devices -- CLI and Go SDK"
   homepage "https://github.com/gherlein/gofi"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gherlein/gofi/releases/download/v0.2.0/gofi_0.2.0_darwin_amd64.tar.gz"
-      sha256 "5c09b5e56de2549d30a2b91accd024d7960bcc101c12deaff67e486169268459"
+      url "https://github.com/gherlein/gofi/releases/download/v0.3.0/gofi_0.3.0_darwin_amd64.tar.gz"
+      sha256 "31ce119bd2fb31d87eea0c83836773e90850038a76cb5d1b9ed92918f6ff9b5b"
 
       define_method(:install) do
         bin.install "gofi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gherlein/gofi/releases/download/v0.2.0/gofi_0.2.0_darwin_arm64.tar.gz"
-      sha256 "49fc7853e27a8a95ab3dddf8b60df6ab067d4b20b012c97534792b9762c8f1d4"
+      url "https://github.com/gherlein/gofi/releases/download/v0.3.0/gofi_0.3.0_darwin_arm64.tar.gz"
+      sha256 "d2e79d5dfa916d07c719a42c25d09694d02a07097b8d7c858a62513be8684c47"
 
       define_method(:install) do
         bin.install "gofi"
@@ -29,15 +29,15 @@ class Gofi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gherlein/gofi/releases/download/v0.2.0/gofi_0.2.0_linux_amd64.tar.gz"
-      sha256 "910ec4f80ffa02ef299640771dfac2809812fd116e18e31fd4b1c0a399a09b8a"
+      url "https://github.com/gherlein/gofi/releases/download/v0.3.0/gofi_0.3.0_linux_amd64.tar.gz"
+      sha256 "b216c45de9ab2c476f7690c74c427448941b2d431dd5a99f1827a3596c6f420f"
       define_method(:install) do
         bin.install "gofi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gherlein/gofi/releases/download/v0.2.0/gofi_0.2.0_linux_arm64.tar.gz"
-      sha256 "e434f55f21eda71e5b453e70aecca07775918bb8ca77d7af243c727775eabd6f"
+      url "https://github.com/gherlein/gofi/releases/download/v0.3.0/gofi_0.3.0_linux_arm64.tar.gz"
+      sha256 "baf74970c69a4ec26006a41aee8eb19a6836800299f03896a0d5149cf4672c88"
       define_method(:install) do
         bin.install "gofi"
       end
@@ -45,6 +45,6 @@ class Gofi < Formula
   end
 
   test do
-    system "#{bin}/gofi", "-h"
+    assert_equal version.to_s, shell_output("#{bin}/gofi --version").strip
   end
 end
