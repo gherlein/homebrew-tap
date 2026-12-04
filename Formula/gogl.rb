@@ -5,20 +5,21 @@
 class Gogl < Formula
   desc "Manage GL.iNet 4.x travel routers over their JSON-RPC API"
   homepage "https://github.com/gherlein/gogl"
-  version "0.1.0"
+  version "0.2.0"
+  license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gherlein/gogl/releases/download/v0.1.0/gogl_0.1.0_darwin_amd64.tar.gz"
-      sha256 "d02973e27d4167af87f396ec58cbd5c9978474dd6998aba24b5c13dec2d67e91"
+      url "https://github.com/gherlein/gogl/releases/download/v0.2.0/gogl_0.2.0_darwin_amd64.tar.gz"
+      sha256 "d1a74b41485cc6fe3dc3a036e6385fd057d403531547b4d90b616a528cdbdbd9"
 
       define_method(:install) do
         bin.install "gogl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gherlein/gogl/releases/download/v0.1.0/gogl_0.1.0_darwin_arm64.tar.gz"
-      sha256 "5625b525d21c2dc2907a308959710834dac6fb67e51422945ac1de77d0e28424"
+      url "https://github.com/gherlein/gogl/releases/download/v0.2.0/gogl_0.2.0_darwin_arm64.tar.gz"
+      sha256 "cbc017d013d1b82fa79ac2eb7ec6bac382fa4a6c9c85a4f9395a31b0b76b0a9e"
 
       define_method(:install) do
         bin.install "gogl"
@@ -28,15 +29,15 @@ class Gogl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gherlein/gogl/releases/download/v0.1.0/gogl_0.1.0_linux_amd64.tar.gz"
-      sha256 "0d19e7ac1e6df9fc288182013e0d80c66010f33144d6be03b37db6f7eb335bee"
+      url "https://github.com/gherlein/gogl/releases/download/v0.2.0/gogl_0.2.0_linux_amd64.tar.gz"
+      sha256 "0766c03e3e9eb7dbbec4e0ba11f57a4b9b2062a5b21b3ee786b0e798acd542b9"
       define_method(:install) do
         bin.install "gogl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gherlein/gogl/releases/download/v0.1.0/gogl_0.1.0_linux_arm64.tar.gz"
-      sha256 "0e210be934c4108b1a38a871731ca0dfa53b6ea74342a476a37d632b9fc80e89"
+      url "https://github.com/gherlein/gogl/releases/download/v0.2.0/gogl_0.2.0_linux_arm64.tar.gz"
+      sha256 "eb8a4f96b8a3611090aa7619527ccdcfc4cfd8bd3c884b2a14900636196a3c3f"
       define_method(:install) do
         bin.install "gogl"
       end
@@ -44,6 +45,6 @@ class Gogl < Formula
   end
 
   test do
-    system "#{bin}/gogl", "-h"
+    assert_match version.to_s, shell_output("#{bin}/gogl --version")
   end
 end
