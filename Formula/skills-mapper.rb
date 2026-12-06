@@ -5,13 +5,13 @@
 class SkillsMapper < Formula
   desc "Map one store of AI agent skills into every coding agent's skills folder"
   homepage "https://github.com/gherlein/sm"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gherlein/sm/releases/download/v0.4.0/skills-mapper_0.4.0_darwin_amd64.tar.gz"
-      sha256 "e787ea09549404443223333f4f58ef7972415fd0ad980221ae65c1bbfd592740"
+      url "https://github.com/gherlein/sm/releases/download/v0.4.1/skills-mapper_0.4.1_darwin_amd64.tar.gz"
+      sha256 "3e1b5d905060bcd34148807ed18a96459e429de8ae1df8304f4d03271169b423"
 
       define_method(:install) do
         bin.install "sm"
@@ -19,8 +19,8 @@ class SkillsMapper < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gherlein/sm/releases/download/v0.4.0/skills-mapper_0.4.0_darwin_arm64.tar.gz"
-      sha256 "5659c2f48d09b2bc269bbe5211d6f00a31de356c50c957fd6cc5761717ffda38"
+      url "https://github.com/gherlein/sm/releases/download/v0.4.1/skills-mapper_0.4.1_darwin_arm64.tar.gz"
+      sha256 "aecf51045db4a7cf0922294b9344e1712a24f96a1a42d86e8322ae72c8c1bd7f"
 
       define_method(:install) do
         bin.install "sm"
@@ -31,16 +31,16 @@ class SkillsMapper < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gherlein/sm/releases/download/v0.4.0/skills-mapper_0.4.0_linux_amd64.tar.gz"
-      sha256 "d77d706c3b0be6e706374a242725a6b1ee237760f867dda26b3a4f19f952c99a"
+      url "https://github.com/gherlein/sm/releases/download/v0.4.1/skills-mapper_0.4.1_linux_amd64.tar.gz"
+      sha256 "c236d15dc6a1c21c1650e74bb80e250c6707284af26c166ee52e10969842bc54"
       define_method(:install) do
         bin.install "sm"
         bin.install "ms"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gherlein/sm/releases/download/v0.4.0/skills-mapper_0.4.0_linux_arm64.tar.gz"
-      sha256 "0282a2d6d3113370d761a10218766ce5d38854ffe6832dd252f2ec8394fb6b15"
+      url "https://github.com/gherlein/sm/releases/download/v0.4.1/skills-mapper_0.4.1_linux_arm64.tar.gz"
+      sha256 "2bb47996a28a6eb2497a42f02ae2dc5021f2591543e8f22067cabf666d995bc9"
       define_method(:install) do
         bin.install "sm"
         bin.install "ms"
