@@ -1,11 +1,11 @@
-# Homebrew formula template for agentdev. scripts/release.sh renders 0.4.0 and
-# 174f82a6ef1771d1b1c5044d0f3bf6a7db69aa7139454f5c48a8882375f923dc at release time and opens a PR to gherlein/homebrew-tap. Do not fill the
+# Homebrew formula template for agentdev. scripts/release.sh renders 0.4.1 and
+# e4926ec49d505ad36ba5024998cf1e0b7c07d096d8ac0fe392c2390be4716bfc at release time and opens a PR to gherlein/homebrew-tap. Do not fill the
 # placeholders by hand — edit this template, then cut a release.
 class Agentdev < Formula
   desc "Run a coding agent (Claude Code) in an isolated, config-driven container"
   homepage "https://github.com/gherlein/agentdev"
-  url "https://github.com/gherlein/agentdev/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "174f82a6ef1771d1b1c5044d0f3bf6a7db69aa7139454f5c48a8882375f923dc"
+  url "https://github.com/gherlein/agentdev/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "e4926ec49d505ad36ba5024998cf1e0b7c07d096d8ac0fe392c2390be4716bfc"
   license "MIT"
   head "https://github.com/gherlein/agentdev.git", branch: "main"
 
